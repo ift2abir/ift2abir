@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="295" viewBox="0 0 900 295" role="img" aria-label="Core Technologies: C, Python, Java, HTML5, CSS3, Git, GitHub">
+  <defs>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D14"/>
+      <stop offset="100%" stop-color="#0D131D"/>
+    </linearGradient>
+    <linearGradient id="topBarStack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="295" rx="14" fill="url(#stackBg)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="24" y="0" width="160" height="2.5" rx="1" fill="url(#topBarStack)"/>
+
+  <!-- Header -->
+  <text x="26" y="33" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">CORE ENGINEERING STACK</text>
+  <text x="874" y="33" text-anchor="end" class="mono" font-size="11" fill="#64748B">LANGUAGES · WEB · VERSION CONTROL</text>
+
+  <!-- ROW 1: C, Python, Java -->
+  <!-- Card 1: C -->
+  <g transform="translate(24, 50)">
+    <rect width="272" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <rect x="0" y="16" width="3" height="52" rx="1.5" fill="#38BDF8"/>
+    <g transform="translate(22, 22)">
+      <path d="M20 2 L35.6 11 V29 L20 38 L4.4 29 V11 Z" fill="#00599C"/>
+      <path d="M20 2 L35.6 11 L20 20 L4.4 11 Z" fill="#659AD2" fill-opacity="0.35"/>
+      <path d="M25.5 16.3 A7.5 7.5 0 1 0 25.5 23.7 L23.2 22.1 A4.7 4.7 0 1 1 23.2 17.9 Z" fill="#FFFFFF"/>
+    </g>
+    <text x="76" y="38" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">C</text>
+    <text x="76" y="56" class="sans" font-size="11.5" fill="#94A3B8">Structured &amp; Systems Programming</text>
+    <rect x="206" y="20" width="52" height="18" rx="5" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="232" y="32.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#38BDF8">CORE</text>
+  </g>
+
+  <!-- Card 2: Python -->
+  <g transform="translate(314, 50)">
+    <rect width="272" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <rect x="0" y="16" width="3" height="52" rx="1.5" fill="#10B981"/>
+    <g transform="translate(22, 22) scale(1.65)">
+      <path d="M11.9 1.5c-4.9 0-4.6 2.1-4.6 2.1v2.2h4.7v.7H5.5S2.4 6.1 2.4 11c0 4.9 2.7 4.7 2.7 4.7h1.6v-2.3s-.1-2.7 2.7-2.7h4.6s2.6.04 2.6-2.5V4.1s.4-2.6-4.7-2.6zm-2.5 1.5a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z" fill="#38BDF8"/>
+      <path d="M12.1 22.5c4.9 0 4.6-2.1 4.6-2.1v-2.2H12v-.7h6.5s3.1.4 3.1-4.5c0-4.9-2.7-4.7-2.7-4.7h-1.6v2.3s.1 2.7-2.7 2.7H10s-2.6-.04-2.6 2.5v4.1s-.4 2.6 4.7 2.6zm2.5-1.5a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z" fill="#FACC15"/>
+    </g>
+    <text x="76" y="38" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Python</text>
+    <text x="76" y="56" class="sans" font-size="11.5" fill="#94A3B8">Data Science, AI &amp; Backend APIs</text>
+    <rect x="196" y="20" width="62" height="18" rx="5" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="227" y="32.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#34D399">PRIMARY</text>
+  </g>
+
+  <!-- Card 3: Java -->
+  <g transform="translate(604, 50)">
+    <rect width="272" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <rect x="0" y="16" width="3" height="52" rx="1.5" fill="#38BDF8"/>
+    <g transform="translate(22, 22)">
+      <!-- Steam + Cup -->
+      <path d="M18 4 C15 8, 22 10, 18 14" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+      <path d="M24 3 C21 7, 27 10, 23 14" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+      <path d="M10 17 H29 V23 C29 28 24.5 31 19.5 31 C14.5 31 10 28 10 23 Z" fill="#38BDF8"/>
+      <path d="M29 18.5 H32 C34 18.5 35 19.8 35 21.5 C35 23.2 34 24.5 32 24.5 H29" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+      <path d="M7 34 Q19.5 37 32 34" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <text x="76" y="38" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Java</text>
+    <text x="76" y="56" class="sans" font-size="11.5" fill="#94A3B8">OOP &amp; Software Architecture</text>
+    <rect x="206" y="20" width="52" height="18" rx="5" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="232" y="32.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#38BDF8">OOP</text>
+  </g>
+
+  <!-- ROW 2: HTML5, CSS3, Git, GitHub -->
+  <!-- Card 4: HTML5 -->
+  <g transform="translate(24, 150)">
+    <rect width="200" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <g transform="translate(18, 22) scale(1.6)">
+      <path d="M3 2l1.6 18.1L12 22l7.4-1.9L21 2H3z" fill="#E34F26"/>
+      <path d="M12 3.5v16.9l6-1.6L19.3 3.5H12z" fill="#EF652A"/>
+      <path d="M12 10.1H8.7l-.2-2.4H12V5.4H6.1l.6 6.9H12v-2.2zm0 5.9l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3V16z" fill="#EBEBEB"/>
+      <path d="M12 10.1v2.2h3l-.3 3.1-2.7.7v2.3l4.9-1.3.7-7H12zm0-4.7v2.3h5.7l.2-2.3H12z" fill="#FFFFFF"/>
+    </g>
+    <text x="66" y="38" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">HTML5</text>
+    <text x="66" y="56" class="sans" font-size="11" fill="#94A3B8">Semantic Web Markup</text>
+  </g>
+
+  <!-- Card 5: CSS3 -->
+  <g transform="translate(241, 150)">
+    <rect width="200" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <g transform="translate(18, 22) scale(1.6)">
+      <path d="M3 2l1.6 18.1L12 22l7.4-1.9L21 2H3z" fill="#1572B6"/>
+      <path d="M12 3.5v16.9l6-1.6L19.3 3.5H12z" fill="#38BDF8"/>
+      <path d="M12 10.1H7l.2 2.2H12v-2.2zm0-4.7H6.6l.2 2.3H12V5.4zm0 10.6l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3V16z" fill="#EBEBEB"/>
+      <path d="M12 10.1v2.2h2.9l-.3 3.1-2.6.7v2.3l4.9-1.3.7-7H12zm0-4.7v2.3h5.5l-.2 2.4H12v2.2h5.1l.4-4.6L17.7 5.4H12z" fill="#FFFFFF"/>
+    </g>
+    <text x="66" y="38" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">CSS3</text>
+    <text x="66" y="56" class="sans" font-size="11" fill="#94A3B8">Responsive UI &amp; Layout</text>
+  </g>
+
+  <!-- Card 6: Git -->
+  <g transform="translate(458, 150)">
+    <rect width="200" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <g transform="translate(18, 22) scale(1.6)">
+      <path d="M21.62 11.11l-8.73-8.73a1.29 1.29 0 0 0-1.82 0L9.25 4.2l2.3 2.3a1.53 1.53 0 0 1 1.94 1.95l2.22 2.22a1.53 1.53 0 1 1-.92.87l-2.07-2.07v5.45a1.53 1.53 0 1 1-1.26-.05V9.31a1.53 1.53 0 0 1-.83-2.01L8.36 5.03l-5.98 5.98a1.29 1.29 0 0 0 0 1.82l8.73 8.73a1.29 1.29 0 0 0 1.82 0l8.69-8.69a1.29 1.29 0 0 0 0-1.76z" fill="#F05032"/>
+    </g>
+    <text x="66" y="38" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">Git</text>
+    <text x="66" y="56" class="sans" font-size="11" fill="#94A3B8">Version Control &amp; Flow</text>
+  </g>
+
+  <!-- Card 7: GitHub -->
+  <g transform="translate(675, 150)">
+    <rect width="201" height="84" rx="10" fill="#101622" stroke="#1E293B"/>
+    <g transform="translate(18, 22) scale(1.6)">
+      <path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.42.36.79 1.07.79 2.16v3.2c0 .31.21.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z" fill="#F8FAFC"/>
+    </g>
+    <text x="66" y="38" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">GitHub</text>
+    <text x="66" y="56" class="sans" font-size="11" fill="#94A3B8">CI/CD &amp; Collaboration</text>
+  </g>
+
+  <!-- Project Ecosystem Footer Strip -->
+  <rect x="24" y="250" width="852" height="30" rx="7" fill="#0D1420" stroke="#1E293B"/>
+  <text x="38" y="269" class="mono" font-size="10.5" font-weight="700" fill="#64748B">PROJECT ECOSYSTEM:</text>
+  <text x="184" y="269" class="mono" font-size="11" fill="#38BDF8">TypeScript</text>
+  <text x="266" y="269" class="mono" font-size="11" fill="#475569">·</text>
+  <text x="282" y="269" class="mono" font-size="11" fill="#34D399">FastAPI</text>
+  <text x="342" y="269" class="mono" font-size="11" fill="#475569">·</text>
+  <text x="358" y="269" class="mono" font-size="11" fill="#CBD5E1">React</text>
+  <text x="406" y="269" class="mono" font-size="11" fill="#475569">·</text>
+  <text x="422" y="269" class="mono" font-size="11" fill="#38BDF8">PostgreSQL</text>
+  <text x="506" y="269" class="mono" font-size="11" fill="#475569">·</text>
+  <text x="522" y="269" class="mono" font-size="11" fill="#CBD5E1">Docker</text>
+  <text x="578" y="269" class="mono" font-size="11" fill="#475569">·</text>
+  <text x="594" y="269" class="mono" font-size="11" fill="#34D399">Vercel</text>
+  <text x="860" y="269" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">VERIFIED IN REPOS</text>
+</svg>

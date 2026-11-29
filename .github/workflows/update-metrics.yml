@@ -1,0 +1,46 @@
+name: Update Profile Metrics Dashboard
+
+on:
+  schedule:
+    # Run daily at 00:30 UTC (06:30 BST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_dashboard.py"
+      - ".github/workflows/update-metrics.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live GitHub dashboard SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ift2abir
+        run: python scripts/generate_dashboard.py
+
+      - name: Commit and push updated SVGs if changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No dashboard changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git commit -m "chore(metrics): refresh live GitHub dashboard telemetry"
+          git push

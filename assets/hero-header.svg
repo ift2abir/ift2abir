@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Ifta Abir — Software Engineering Student and Aspiring Data Science Engineer">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="55%" stop-color="#0D131D"/>
+      <stop offset="100%" stop-color="#091018"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="70%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="glowEmerald" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="88%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="898" height="248" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateX(-220px); opacity: 0; }
+        25% { opacity: 0.7; }
+        75% { opacity: 0.7; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      @keyframes waveShift {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-180px); }
+      }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; transform-origin: 650px 31px; }
+      .cursor { animation: blinkCursor 1.05s steps(1, end) infinite; }
+      .sweep { animation: scanSweep 5.5s ease-in-out infinite; }
+      .wave { animation: waveShift 7s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="900" height="250" fill="url(#heroBg)"/>
+    <rect x="0" y="0" width="900" height="250" fill="url(#microGrid)"/>
+    <rect x="0" y="0" width="900" height="250" fill="url(#glowEmerald)"/>
+    <rect x="0" y="0" width="900" height="250" fill="url(#glowBlue)"/>
+
+    <!-- Top accent hairline + animated sweep -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accentLine)" opacity="0.85"/>
+    <rect class="sweep" x="0" y="0" width="180" height="3" fill="#FFFFFF" opacity="0.55"/>
+
+    <!-- Top status bar -->
+    <text x="36" y="35" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#38BDF8">// GITHUB ENGINEERING DASHBOARD</text>
+    <circle cx="650" cy="31" r="4.5" fill="#10B981" class="pulse"/>
+    <text x="662" y="35" class="mono" font-size="11" fill="#94A3B8">DHAKA, BD  ·  ACTIVE DEVELOPER</text>
+
+    <!-- Main Identity -->
+    <text x="36" y="96" class="sans" font-size="38" font-weight="800" letter-spacing="-0.8" fill="url(#nameGrad)">Ifta Abir</text>
+    <rect x="206" y="72" width="92" height="24" rx="12" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="252" y="88" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#34D399">@ift2abir</text>
+
+    <!-- Animated Role Prompt -->
+    <rect x="36" y="114" width="520" height="34" rx="8" fill="#0D1420" stroke="#1E293B" stroke-width="1"/>
+    <text x="50" y="135" class="mono" font-size="12.5" fill="#10B981">&gt;_</text>
+    <text x="74" y="135" class="sans" font-size="12.5" font-weight="500" fill="#E2E8F0">Software Engineering Student  ·  Aspiring Data Science Engineer  ·  Developer</text>
+    <rect x="536" y="123" width="7" height="15" rx="1" fill="#38BDF8" class="cursor"/>
+
+    <!-- Domain Interest Pills -->
+    <g transform="translate(36, 166)">
+      <rect x="0" y="0" width="110" height="26" rx="6" fill="#111827" stroke="#1E293B"/>
+      <circle cx="13" cy="13" r="3" fill="#10B981"/>
+      <text x="23" y="17" class="sans" font-size="11" font-weight="500" fill="#CBD5E1">Data Science</text>
+
+      <rect x="118" y="0" width="144" height="26" rx="6" fill="#111827" stroke="#1E293B"/>
+      <circle cx="131" cy="13" r="3" fill="#38BDF8"/>
+      <text x="141" y="17" class="sans" font-size="11" font-weight="500" fill="#CBD5E1">Artificial Intelligence</text>
+
+      <rect x="270" y="0" width="130" height="26" rx="6" fill="#111827" stroke="#1E293B"/>
+      <circle cx="283" cy="13" r="3" fill="#10B981"/>
+      <text x="293" y="17" class="sans" font-size="11" font-weight="500" fill="#CBD5E1">Web Development</text>
+
+      <rect x="408" y="0" width="146" height="26" rx="6" fill="#111827" stroke="#1E293B"/>
+      <circle cx="421" cy="13" r="3" fill="#38BDF8"/>
+      <text x="431" y="17" class="sans" font-size="11" font-weight="500" fill="#CBD5E1">Software Engineering</text>
+    </g>
+
+    <!-- Right Telemetry Metadata Card -->
+    <rect x="606" y="48" width="258" height="168" rx="10" fill="#0B1018" stroke="#1E293B" stroke-width="1"/>
+    <text x="622" y="69" class="mono" font-size="10" font-weight="700" letter-spacing="1.2" fill="#64748B">ACADEMIC &amp; TEAM TELEMETRY</text>
+    <line x1="622" y1="77" x2="848" y2="77" stroke="#1E293B" stroke-width="1"/>
+
+    <text x="622" y="96" class="mono" font-size="9.5" fill="#64748B">UNIVERSITY</text>
+    <text x="622" y="111" class="sans" font-size="12" font-weight="600" fill="#F1F5F9">Daffodil International University</text>
+
+    <text x="622" y="131" class="mono" font-size="9.5" fill="#64748B">DEPARTMENT</text>
+    <text x="622" y="146" class="sans" font-size="12" font-weight="600" fill="#CBD5E1">Software Engineering</text>
+
+    <text x="622" y="166" class="mono" font-size="9.5" fill="#64748B">TEAM</text>
+    <text x="622" y="181" class="sans" font-size="12" font-weight="600" fill="#38BDF8">DIU Neural Forge</text>
+
+    <text x="622" y="198" class="mono" font-size="9.5" fill="#64748B">RECOGNITION</text>
+    <text x="622" y="211" class="sans" font-size="11.5" font-weight="600" fill="#34D399">Idea to Unicorn Finalist</text>
+
+    <!-- Subtle animated telemetry signal wave along bottom -->
+    <g class="wave" opacity="0.45">
+      <path d="M0,234 Q45,222 90,234 T180,234 T270,234 T360,234 T450,234 T540,234 T630,234 T720,234 T810,234 T900,234 T990,234 T1080,234" fill="none" stroke="url(#accentLine)" stroke-width="1.5"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="14" fill="none" stroke="#1E293B" stroke-width="1"/>
+</svg>
